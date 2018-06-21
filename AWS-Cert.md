@@ -9,7 +9,10 @@ Now it’s test time!  Having all my notes, reading the whitepapers, and taking 
 I click the End Test button super anxious to see what the result is… Congratulations! You passed the exam.  WHAT A RELIEF.  But I still want confirmation from AWS as I had read some who took the exam didn’t hear for hours or days.  The next morning, I check my AWS Training account and there is my badge & certificate!  I am already looking forward to my next cert… loved the feeling of accomplishment!
 
 Eric Kubla
+
 VMUG Leader - Pittsburgh
+
 vExpert x4
+
 AWS - CCP
 
