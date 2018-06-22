@@ -1,6 +1,6 @@
 Eric Kubla - 6/21/2018
 
-Hello!  As a first time certification recipient, I thought now would be a good time to be a first time blogger as well.  A couple months ago I decided I want to get some certs, but where do I start.  I started looking into some VmMare certs (will try some of these soon) because that is what I’m most familiar with.  But I started playing with AWS and thought I’d like to know more about it.
+Hello!  As a first time certification recipient, I thought now would be a good time to be a first time blogger as well.  A couple months ago I decided I want to get some certs, but where do I start.  I started looking into some VMware certs (will try some of these soon) because that is what I’m most familiar with.  But I started playing with AWS and thought I’d like to know more about it.
 
 I started reading some whitepapers then to AWS Training site.  I ended up using https://acloud.guru for my training.  Started off great, was flying through the course but things come up… work, family, etc.  During the time not keeping up with the training I thought I would forget half of what I just learned.  What I did when I started was take notes through out the training videos, made an outline, and highlighted important parts.  Having done that, it didn’t take long for me to refresh what I had learned.  So, back to the training.  I schedule it 2 weeks out from when I started studying again to give myself a hard deadline (afraid I may never do it if I don’t find a way to force myself).
 
