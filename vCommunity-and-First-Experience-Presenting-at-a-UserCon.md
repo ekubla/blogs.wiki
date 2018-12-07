@@ -6,7 +6,7 @@ With that being said, I didn't get here on my own, I had a lot of help preparing
 
 I owe a huge shout out to my wife Kari for her support, Ariel Sanchez -@arielsanchezmor, Matt Puthoff - @puthoffmatt, Fares Khoury - @fkhoury1701 (fellow PGH VMUG leader), Tim Davis - @vtimd (Austin, TX), and Matt Langguth - @gsxesx (Central PA VMUG Leader) for the assistance, advice, and recommendations.  This is what makes the vCommunity great… everyone is there to help.  I would like to thank the Nashville VMUG, VMUG staff and Falcon Belew for the great experience and the great leaders of the Nashville VMUG for the hospitality.
 
-I would recommend that you break out of your comfort zone, try something different, engage with the larger IT vCommunity, and attend some other VMUGs whether it be quarterly meetings or UserCons.  VMworld is a great forum for networking and engaging others in the field and learning, but meeting in a smaller environment has its perks too.  This experience and the VMUG community has helped me grow professionally and try something I never thought I’d do.
+I would recommend that you break out of your comfort zone, try something different, engage with the larger IT vCommunity, and attend some other VMUGs whether it be quarterly meetings or UserCons.  VMworld is a great forum for networking and engaging others in the field and learning, but meeting in a smaller environment has its perks too.  This experience and the VMUG community has helped me grow personally and professionally and try something I never thought I’d do.
 
 Eric Kubla
 @erickubla
